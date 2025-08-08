@@ -106,7 +106,6 @@ proxy-groups:
 
 rules:
  - IP-CIDR,198.18.0.1/16,REJECT,no-resolve
- - RULE-SET,Block,IKLAN
  - RULE-SET,Game,GAME
  - RULE-SET,Umum,MIX-X
  - RULE-SET,indo,ID-X
